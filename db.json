@@ -1,0 +1,153 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "8943",
+      "email": "admin2@gmail.com",
+      "password": "123456",
+      "fullName": "Trần Trung Quân"
+    }
+  ],
+  "events": [
+    {
+      "id": "1",
+      "title": "Hội thảo ReactJS",
+      "date": "2025-11-09",
+      "time": "09:00",
+      "description": "Giới thiệu React 19 và các hook mới",
+      "userId": "1"
+    },
+    {
+      "id": "2",
+      "title": "Họp team dự án",
+      "date": "2025-11-10",
+      "time": "14:30",
+      "description": "Review tiến độ dự án Event Master",
+      "userId": "1"
+    },
+    {
+      "id": "3",
+      "title": "Workshop UI/UX Design",
+      "date": "2025-11-12",
+      "time": "10:00",
+      "description": "Học các nguyên tắc thiết kế giao diện hiện đại",
+      "userId": "8943"
+    },
+    {
+      "id": "4",
+      "title": "Sinh nhật công ty",
+      "date": "2025-11-15",
+      "time": "18:00",
+      "description": "Kỷ niệm 5 năm thành lập công ty",
+      "userId": "1"
+    },
+    {
+      "id": "5",
+      "title": "Khóa học TypeScript",
+      "date": "2025-11-20",
+      "time": "",
+      "description": "Khóa học nâng cao về TypeScript và type safety",
+      "userId": "8943"
+    },
+    {
+      "id": "81c7",
+      "title": "EX react",
+      "date": "2025-11-21",
+      "time": "03:36",
+      "description": "Hadsadadsasd\n",
+      "userId": "8943"
+    },
+    {
+      "id": "760b",
+      "title": "FER202",
+      "date": "2025-11-14",
+      "time": "20:21",
+      "description": "",
+      "userId": "8943"
+    },
+    {
+      "id": "869f",
+      "title": "FER1222",
+      "date": "2025-11-06",
+      "time": "16:25",
+      "description": "Test case",
+      "userId": "8943"
+    },
+    {
+      "id": "3dec",
+      "title": "FER1223",
+      "date": "2025-11-05",
+      "time": "16:27",
+      "description": "Xem đi ",
+      "userId": "8943"
+    },
+    {
+      "id": "f557",
+      "title": "Part",
+      "date": "2024-02-13",
+      "time": "16:35",
+      "description": "",
+      "userId": "8943"
+    },
+    {
+      "id": "e4b9",
+      "title": "ádsadasda",
+      "date": "2025-11-10",
+      "time": "16:36",
+      "description": "tsstssts\n",
+      "userId": "8943"
+    },
+    {
+      "id": "84cb",
+      "title": "ạdadsad",
+      "date": "2025-11-10",
+      "time": "16:35",
+      "description": "dấd",
+      "userId": "8943"
+    },
+    {
+      "id": "4444",
+      "title": "ABC",
+      "date": "2025-11-10",
+      "time": "17:05",
+      "description": "dấdadasdadada",
+      "userId": "8943"
+    },
+    {
+      "id": "13dd",
+      "title": "ádadasa",
+      "date": "2025-11-10",
+      "time": "17:10",
+      "description": "",
+      "userId": "8943"
+    },
+    {
+      "id": "14ed",
+      "title": "áhjdabdsjahda",
+      "date": "2025-11-10",
+      "time": "17:17",
+      "description": "",
+      "userId": "8943"
+    },
+    {
+      "id": "d962",
+      "title": "ádadasdas",
+      "date": "2025-11-10",
+      "time": "17:19",
+      "description": "",
+      "userId": "8943"
+    },
+    {
+      "id": "f425",
+      "title": "em yeu thay",
+      "date": "2025-11-10",
+      "time": "17:21",
+      "description": "",
+      "userId": "8943"
+    }
+  ]
+}

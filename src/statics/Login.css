@@ -1,0 +1,77 @@
+/* Cột hình ảnh nền bên trái */
+.login-image-section {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hiệu ứng overlay pattern */
+.login-image-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 40% 20%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+  animation: float 15s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+/* Container cho form đăng nhập */
+.login-form-container {
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem;
+}
+
+/* Responsive cho thiết bị nhỏ hơn */
+@media (max-width: 767.98px) {
+  .login-form-container {
+    padding: 1.5rem;
+  }
+}
+
+/* Đường kẻ "HOẶC" */
+.separator {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #6c757d; /* text-muted color */
+}
+
+.separator::before,
+.separator::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #dee2e6; /* border-color */
+}
+
+.separator:not(:empty)::before {
+  margin-right: .5em;
+}
+
+.separator:not(:empty)::after {
+  margin-left: .5em;
+}
+
+/* Nút bấm mạng xã hội */
+.btn-outline-danger, .btn-outline-primary {
+  font-size: 0.9rem;
+}

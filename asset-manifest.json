@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/EventMaster/static/css/main.8042f479.css",
+    "main.js": "/EventMaster/static/js/main.0dda29c3.js",
+    "static/js/453.929a2cf0.chunk.js": "/EventMaster/static/js/453.929a2cf0.chunk.js",
+    "index.html": "/EventMaster/index.html",
+    "main.8042f479.css.map": "/EventMaster/static/css/main.8042f479.css.map",
+    "main.0dda29c3.js.map": "/EventMaster/static/js/main.0dda29c3.js.map",
+    "453.929a2cf0.chunk.js.map": "/EventMaster/static/js/453.929a2cf0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8042f479.css",
+    "static/js/main.0dda29c3.js"
+  ]
+}
